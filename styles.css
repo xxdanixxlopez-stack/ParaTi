@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #fff8f9;
+  font-family: 'Lora', Georgia, serif;
+  color: #444;
+}
+
+header {
+  background-color: #ffe4ec;
+  padding: 60px 20px;
+  text-align: center;
+  border-bottom: 2px solid #f7b8cc;
+}
+
+h1 {
+  font-size: 22px;
+  color: #b03060;
+  line-height: 1.6;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+main {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 50px 20px;
+}
+
+h2 {
+  font-size: 18px;
+  color: #c0395a;
+  margin-bottom: 30px;
+  line-height: 1.6;
+  font-style: italic;
+}
+
+p {
+  font-size: 17px;
+  line-height: 1.9;
+  margin-bottom: 24px;
+  text-align: justify;
+  color: #555;
+}
+
+.cierre {
+  text-align: center;
+  font-size: 18px;
+  color: #b03060;
+  font-style: italic;
+  margin-top: 40px;
+  padding-top: 30px;
+  border-top: 1px solid #f7b8cc;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  font-size: 24px;
+}
